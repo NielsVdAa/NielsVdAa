@@ -3,7 +3,7 @@
 Hi 👋 
 
 I'm currently learning Django and Python 🐍
-Combining fulltime work with studying 📖 
+Combining fulltime work with helping SME's 📖 
 Sports: 🚴‍♂️
 
 <!--
